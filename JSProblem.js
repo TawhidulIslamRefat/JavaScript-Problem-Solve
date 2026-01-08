@@ -8,7 +8,7 @@ function reverseString (str) {
 };
 
 const textString = "hello";
-console.log(reverseString(textString));
+// console.log(reverseString(textString));
 
 // Problem 2 Count Vowels in a String
 function countVowels (str) {
@@ -24,7 +24,7 @@ function countVowels (str) {
 };
 
 const textString1 = "programming";
-console.log(countVowels(textString));
+// console.log(countVowels(textString));
 
 // Problem 3 Check for Palindrome
 function Palindrome(string) {
@@ -37,8 +37,8 @@ function Palindrome(string) {
 
 const textString2 = "madam";
 const textString3 = "hello";
-console.log(Palindrome(textString2));
-console.log(Palindrome(textString3));
+// console.log(Palindrome(textString2));
+// console.log(Palindrome(textString3));
 
 // Problem 4 Find the Maximum Number
 function findMaxNumber(array) {
@@ -53,7 +53,7 @@ function findMaxNumber(array) {
 };
 
 const textNumbers = [5,1, 9, 3];
-console.log(findMaxNumber(textNumbers));
+// console.log(findMaxNumber(textNumbers));
 
 // Problem 5 Remove Duplicates from an Array
 function removeDuplicates(array) {
@@ -69,7 +69,7 @@ function removeDuplicates(array) {
 };
 
 const textDuplicate = [1, 2, 2, 3, 4, 4];
-console.log(removeDuplicates(textDuplicate));
+// console.log(removeDuplicates(textDuplicate));
 
 // Problem 6 Sum of All Numbers in an Array
 function sumArray(array) {
@@ -82,7 +82,7 @@ function sumArray(array) {
 };
 
 const textSumOfArray = [1, 2, 3, 4]
-console.log(sumArray(textSumOfArray));
+// console.log(sumArray(textSumOfArray));
 
 //  Problem 7 Find Even Numbers in an Array
 function findEvenNumber(array) {
@@ -97,7 +97,7 @@ function findEvenNumber(array) {
 };
 
 const textFindEvenNumber = [1, 2, 3, 4, 5, 6];
-console.log(findEvenNumber(textFindEvenNumber));
+// console.log(findEvenNumber(textFindEvenNumber));
 
 //  Problem 8 Capitalize First Letter of Each Word
 function capitalizeFirstLetterOfWord (string) {
@@ -112,7 +112,7 @@ function capitalizeFirstLetterOfWord (string) {
 };
 
 const checkCapitalize = "hello world";
-console.log(capitalizeFirstLetterOfWord(checkCapitalize));
+// console.log(capitalizeFirstLetterOfWord(checkCapitalize));
 
 // Problem 9 Find the Factorial of a Number
 function Factorial(number) {
@@ -124,7 +124,7 @@ function Factorial(number) {
 };
 
 const checkFactorialOfNumber = 5;
-console.log(Factorial(checkFactorialOfNumber));
+// console.log(Factorial(checkFactorialOfNumber));
 
 // Problem 10 PingPong Challenge
 function PingPong() {
@@ -143,4 +143,4 @@ function PingPong() {
     console.log(result.join(", "));
 };
 
-PingPong();
+// PingPong();
